@@ -1,0 +1,115 @@
+> The 5 Mistakes in the Resume:
+
+1. Inconsistent formatting of job titles:
+
+   - "Professional ExperienceProject Manager" is missing a space and a line break. It should be two separate lines: "Professional Experience" as a section title, and "Project Manager" as the job title.
+
+2. Missing job title for the first position:
+
+   The current role at "Innovative Company" only shows the company name and dates, but "no actual job title" (it should say "Project Manager" clearly as the title).
+
+3. Inconsistent date formatting: 
+
+   - First job: "2020 - Current" (inconsistent style)  
+   - Second job: "May 2018 to Dec 2019" (different style)  
+   Dates should follow the same format throughout the resume.
+
+4. Bullet points are too generic and weak:
+
+   All bullet points are vague ("Managed various projects successfully", "Improved company processes", "Worked with several teams…"). They lack achievements, metrics, and action verbs.
+
+5. Education section is incomplete and poorly formatted:
+
+   - The Master’s degree line is missing the field of study in a clean way.  
+   - Bachelor’s degree is missing the graduation year.  
+   - Inconsistent punctuation and structure between the two degrees.
+
+> Fixing Each Mistake:
+
+~ Fix 1 and 2, Job titles and section header:
+
+Wrong:
+"Professional ExperienceProject Manager
+Innovative Company – New York, USA
+2020 - Current"
+
+Correct:
+"Professional Experience
+
+Project Manager
+Innovative Company – New York, USA
+2020 – Present"
+
+
+~ Fix 3, Consistent date format:
+
+Use one of these two professional styles:
+
+Option A: "2020 – Present"  
+Option B: "May 2018 – December 2019"
+
+~ Fix 4, Stronger bullet points:
+
+Weak (original):
+"
+- Managed various projects successfully.
+- Improved company processes.
+- Worked with several teams to complete tasks."
+
+Strong (improved):
+"
+- Led 12 cross-functional projects from initiation to delivery, resulting in an average 18% reduction in project timeline.
+- Streamlined internal processes using Agile methodologies, increasing team efficiency by 25%.
+- Collaborated with 5 development and product teams to successfully deliver 8 major features."
+
+~ Fix 5, Clean Education section:
+
+Improved version:
+Education:
+"
+- M.Sc. in Computer Science  
+  University of California, 2016 – 2018
+
+- B.Sc. in Computer Science  
+  University of Los Angeles, 2012 – 2016"
+
+
+
+> Corrected Version of the CV:
+
+John Doe 
+📞 +1 123-456-7890 | ✉️ johndoe@email.com | 🔗 linkedin.com/in/johndoe
+
+Professional Experience
+
+Project Manager  
+Innovative Company – New York, USA  
+2020 – Present
+- Led 12 cross-functional projects, consistently delivering on time and under budget, with an average 18% reduction in project duration.
+- Designed and implemented process improvements using Agile methodologies, increasing team productivity by 25%.
+- Collaborated with engineering, design, and stakeholder teams to successfully launch multiple high-impact initiatives.
+
+Web Developer  
+Startup Dynamic – Los Angeles, USA  
+May 2018 – December 2019
+- Developed a full-stack e-commerce platform from scratch using modern web technologies.
+- Designed and implemented secure payment systems, ensuring PCI-DSS compliance and zero security breaches.
+- Collaborated closely with UX/UI designers to deliver a responsive and user-friendly interface.
+
+Education
+
+- M.Sc. in Computer Science  
+  University of California, 2016 – 2018
+
+- B.Sc. in Computer Science 
+  University of Los Angeles, 2012 – 2016
+
+Skills  
+Team Leadership • Agile Methodology • Project Management • Docker • Python • Communication • Scrum
+
+Languages 
+- English (Fluent)  
+- French (Intermediate)
+
+
+
